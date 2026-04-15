@@ -1,0 +1,22 @@
+# Competitive Programming / C++ build outputs
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.pdb
+
+# Debug and logs
+*.log
+*.tmp
+
+# VS Code workspace settings (optional)
+.vscode/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
